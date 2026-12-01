@@ -1375,11 +1375,43 @@
       </p>
     </div>
     <span style="font-size:.82rem;color:var(--yellow);background:rgba(255,215,0,.08);border:1px solid rgba(255,215,0,.25);padding:5px 14px;border-radius:20px;font-weight:600;">
-      📁 3 Curated Albums
+      📁 6 Curated Albums
     </span>
   </div>
 
   <div class="ms-albums-grid">
+    <!-- Album 0 (Featured International): Sepang 1000km (S1K 2026) Malaysia -->
+    <div class="ms-album-card" onclick="openGallery('s1k',0)">
+      <div class="ms-album-thumb">
+        <img src="img/s1k_01.jpg" alt="Sepang 1000km (S1K 2026) — Sepang International Circuit, Malaysia" loading="lazy">
+        <span class="ms-album-badge">🇲🇾 Sepang 1000km (S1K)</span>
+        <span class="ms-album-count">
+          <span class="lang-th">📁 อัลบั้ม 28 รูป (Full Res)</span>
+          <span class="lang-en">📁 Album · 28 Photos (Full Res)</span>
+        </span>
+      </div>
+      <div class="ms-album-info">
+        <h4 class="ms-album-h3">Sepang 1000km (S1K 2026) — International Endurance Race</h4>
+        <div class="ms-album-meta">
+          <span class="lang-th">📍 Sepang International Circuit, Malaysia | SCHMACO / Piston Project / R&amp;R</span>
+          <span class="lang-en">📍 Sepang International Circuit, Malaysia | SCHMACO / Piston Project / R&amp;R</span>
+        </div>
+        <p class="ms-album-desc lang-th">
+          ปฏิบัติภารกิจช่างภาพมอเตอร์สปอร์ตระดับนานาชาติ ณ สนามเซปัง ประเทศมาเลเซีย บันทึกการแข่ง Endurance 1,000 กม. ครบทุกช่วงเวลา ตั้งแต่ Starting Grid แสงแดดจ้า ช็อต Panning หน้าธงมาเลเซียยักษ์ แสงทองยามเย็น จนถึงการดวลความเร็วและพิทสต็อปกลางคืนสุดดราม่า
+        </p>
+        <p class="ms-album-desc lang-en">
+          International endurance race coverage at Sepang International Circuit, Malaysia. Full day-to-night storytelling from starting grid and giant Malaysian flag panning to golden-hour chases, blazing headlights, and dramatic night endurance pit stops.
+        </p>
+        <div class="ms-album-action">
+          <span>
+            <span class="lang-th">🖼️ เปิดดูอัลบั้มเต็มจอ (28 Photos)</span>
+            <span class="lang-en">🖼️ View Full Album (28 Photos)</span>
+          </span>
+          <span>→</span>
+        </div>
+      </div>
+    </div>
+
     <!-- Album 1: Thailand Super Series 2026 -->
     <div class="ms-album-card" onclick="openGallery('tss',0)">
       <div class="ms-album-thumb">
@@ -1905,6 +1937,18 @@ const galleries = {
       'img/rmc_06.jpg',
     ]
   },
+  s1k: {
+    title: 'Sepang 1000km (S1K 2026) — Sepang International Circuit, Malaysia (28 Photos)',
+    images: [
+      'img/s1k_01.jpg', 'img/s1k_02.jpg', 'img/s1k_03.jpg', 'img/s1k_04.jpg',
+      'img/s1k_05.jpg', 'img/s1k_06.jpg', 'img/s1k_07.jpg', 'img/s1k_08.jpg',
+      'img/s1k_09.jpg', 'img/s1k_10.jpg', 'img/s1k_11.jpg', 'img/s1k_12.jpg',
+      'img/s1k_13.jpg', 'img/s1k_14.jpg', 'img/s1k_15.jpg', 'img/s1k_16.jpg',
+      'img/s1k_17.jpg', 'img/s1k_18.jpg', 'img/s1k_19.jpg', 'img/s1k_20.jpg',
+      'img/s1k_21.jpg', 'img/s1k_22.jpg', 'img/s1k_23.jpg', 'img/s1k_24.jpg',
+      'img/s1k_25.jpg', 'img/s1k_26.jpg', 'img/s1k_27.jpg', 'img/s1k_28.jpg'
+    ]
+  },
   tss: {
     title: 'Thailand Super Series 2026 — Chang International Circuit (TSS)',
     images: [
@@ -1990,6 +2034,7 @@ let plbIdx = 0;
 
 function openPLB(i){ openGallery('product', i||0); }
 function openSCGLB(i){ openGallery('scg', i||0); }
+function openS1kLB(i){ openGallery('s1k', i||0); }
 function openTssLB(i){ openGallery('tss', i||0); }
 function openBangsaenLB(i){ openGallery('bangsaen', i||0); }
 function openD1GPLB(i){ openGallery('d1gp', i||0); }

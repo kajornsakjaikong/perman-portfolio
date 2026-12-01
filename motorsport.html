@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motorsport & Automotive Photography — Kajornsak Jaikong (Percussionman)</title>
+  <meta name="description" content="Official Motorsport & Automotive Media Portfolio by Kajornsak Jaikong (Percussionman). Lead trackside photography for Sepang 1000km (S1K Malaysia), Thailand Super Series, Bangsaen Grand Prix, D1GP Thailand, and Circuit Racing.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏎️</text></svg>">
+
+  <!-- Open Graph / LINE / Facebook Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kajornsakjaikong.github.io/perman-portfolio/motorsport.html">
+  <meta property="og:title" content="Motorsport & Automotive Photography — Kajornsak Jaikong (Percussionman)">
+  <meta property="og:description" content="Lead Trackside Motorsport Media Specialist. High-speed panning, night endurance pit stops, and apex storytelling across Sepang 1000km (S1K Malaysia), Thailand Super Series, Bangsaen Grand Prix, and D1 Grand Prix.">
+  <meta property="og:image" content="https://kajornsakjaikong.github.io/perman-portfolio/img/tss_01.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #070709;
+      --card-bg: rgba(18, 18, 24, 0.75);
+      --card-border: rgba(255, 215, 0, 0.12);
+      --card-border-hover: rgba(255, 215, 0, 0.45);
+      --gold: #d4af37;
+      --gold-light: #ffd700;
+      --gold-glow: rgba(212, 175, 55, 0.25);
+      --red-accent: #e52d27;
+      --text: #f0f0f5;
+      --text-muted: #9aa0a6;
+      --font-en: 'Plus Jakarta Sans', sans-serif;
+      --font-th: 'Prompt', 'Plus Jakarta Sans', sans-serif;
+    }
+
+    * { margin:0; padding:0; box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font-th);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* Bilingual Switcher */
+    body:not(.lang-en) .lang-en { display:none !important; }
+    body.lang-en .lang-th { display:none !important; }
+    body.lang-en { font-family: var(--font-en); }
+
+    /* Sticky Navigation */
+    .top-nav {
+      position: sticky; top: 0; z-index: 1000;
+      background: rgba(7, 7, 9, 0.88);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 14px 28px;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 10px;
+      text-decoration: none; color: #fff; font-weight: 800; font-size: 1.15rem;
+      letter-spacing: -0.5px;
+    }
+    .brand span { color: var(--gold-light); }
+    .nav-links {
+      display: flex; align-items: center; gap: 18px; list-style: none;
+    }
+    .nav-link {
+      color: #ccc; text-decoration: none; font-size: 0.9rem; font-weight: 500;
+      padding: 6px 14px; border-radius: 8px; transition: all 0.25s ease;
+    }
+    .nav-link:hover, .nav-link.active {
+      color: #fff; background: rgba(255, 255, 255, 0.06); border-color: var(--gold);
+    }
+    .nav-link.active { color: var(--gold-light); }
+    
+    .nav-tools {
+      display: flex; align-items: center; gap: 12px;
+    }
+    .lang-switcher {
+      display: flex; background: rgba(255, 255, 255, 0.05);
+      padding: 3px; border-radius: 20px; border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .lang-btn {
+      background: transparent; border: none; color: #888;
+      padding: 4px 10px; border-radius: 16px; font-size: 0.78rem; font-weight: 700;
+      cursor: pointer; transition: all 0.25s ease;
+    }
+    .lang-btn.active {
+      background: var(--gold); color: #000; box-shadow: 0 0 10px var(--gold-glow);
+    }
+    .btn-main-port {
+      background: linear-gradient(135deg, rgba(255, 215, 0, 0.15), rgba(212, 175, 55, 0.05));
+      border: 1px solid var(--gold); color: var(--gold-light);
+      padding: 6px 14px; border-radius: 20px; font-size: 0.82rem; font-weight: 600;
+      text-decoration: none; transition: all 0.25s;
+    }
+    .btn-main-port:hover {
+      background: var(--gold); color: #000; box-shadow: 0 0 16px var(--gold-glow);
+    }
+
+    /* Hero Banner */
+    .hero {
+      position: relative;
+      min-height: 65vh;
+      display: flex; align-items: center; justify-content: center;
+      text-align: center;
+      padding: 90px 24px 60px;
+      background: radial-gradient(circle at center, rgba(229, 45, 39, 0.12) 0%, rgba(7, 7, 9, 0.98) 75%), url('img/tss_01.jpg') center/cover no-repeat;
+    }
+    .hero::before {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(180deg, rgba(7,7,9,0.7) 0%, rgba(7,7,9,0.85) 60%, var(--bg) 100%);
+    }
+    .hero-content {
+      position: relative; z-index: 2; max-width: 960px; margin: 0 auto;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(229, 45, 39, 0.15); border: 1px solid rgba(229, 45, 39, 0.4);
+      color: #ff6b6b; padding: 6px 18px; border-radius: 30px;
+      font-size: 0.82rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 1.5px; margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.8rem);
+      font-weight: 900; line-height: 1.15; letter-spacing: -1px; margin-bottom: 18px;
+      background: linear-gradient(135deg, #ffffff 40%, var(--gold-light) 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .hero-sub {
+      font-size: clamp(1rem, 2vw, 1.25rem); color: var(--text-muted);
+      max-width: 780px; margin: 0 auto 32px; font-weight: 400; line-height: 1.7;
+    }
+    .hero-stats {
+      display: flex; justify-content: center; gap: 28px; flex-wrap: wrap;
+      margin-top: 20px;
+    }
+    .stat-box {
+      background: var(--card-bg); border: 1px solid var(--card-border);
+      border-radius: 12px; padding: 12px 24px; min-width: 140px;
+    }
+    .stat-num {
+      font-size: 1.8rem; font-weight: 800; color: var(--gold-light);
+    }
+    .stat-label {
+      font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px;
+    }
+
+    /* Container & Section */
+    .container {
+      max-width: 1300px; margin: 0 auto; padding: 0 24px;
+    }
+    .section-title-wrap {
+      margin: 60px 0 32px;
+      display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08); padding-bottom: 18px;
+    }
+    .sec-tag {
+      color: var(--gold); font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 2px;
+    }
+    .sec-title {
+      font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 800; color: #fff; margin-top: 4px;
+    }
+
+    /* Album Grid */
+    .album-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      gap: 28px;
+      margin-bottom: 70px;
+    }
+    .album-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 18px;
+      overflow: hidden;
+      cursor: pointer;
+      display: flex; flex-direction: column;
+      transition: all 0.35s cubic-bezier(0.165, 0.84, 0.44, 1);
+    }
+    .album-card:hover {
+      transform: translateY(-7px);
+      border-color: var(--card-border-hover);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.7), 0 0 25px rgba(255, 215, 0, 0.18);
+    }
+    .album-thumb-wrap {
+      position: relative; width: 100%; aspect-ratio: 16/9; overflow: hidden; background: #000;
+    }
+    .album-thumb-wrap img {
+      width: 100%; height: 100%; object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+    .album-card:hover .album-thumb-wrap img {
+      transform: scale(1.05);
+    }
+    .album-badge {
+      position: absolute; top: 14px; left: 14px;
+      background: rgba(7, 7, 9, 0.85); backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: #fff; font-size: 0.75rem; font-weight: 700;
+      padding: 5px 12px; border-radius: 20px;
+    }
+    .album-count {
+      position: absolute; bottom: 14px; right: 14px;
+      background: rgba(0, 0, 0, 0.8); backdrop-filter: blur(8px);
+      border: 1px solid var(--gold);
+      color: var(--gold-light); font-size: 0.75rem; font-weight: 600;
+      padding: 4px 10px; border-radius: 14px;
+    }
+    .album-info {
+      padding: 24px; display: flex; flex-direction: column; flex-grow: 1;
+    }
+    .album-name {
+      font-size: 1.25rem; font-weight: 800; color: #fff; margin-bottom: 8px; line-height: 1.35;
+    }
+    .album-meta {
+      font-size: 0.82rem; color: var(--gold); margin-bottom: 12px; font-weight: 500;
+    }
+    .album-desc {
+      font-size: 0.88rem; color: #aaa; line-height: 1.6; margin-bottom: 20px; flex-grow: 1;
+    }
+    .album-action {
+      display: flex; justify-content: space-between; align-items: center;
+      padding-top: 14px; border-top: 1px solid rgba(255, 255, 255, 0.06);
+      color: var(--gold-light); font-size: 0.85rem; font-weight: 700;
+    }
+
+    /* Gear Section */
+    .gear-section {
+      background: linear-gradient(180deg, rgba(18,18,24,0.6) 0%, rgba(7,7,9,0.9) 100%);
+      border: 1px solid var(--card-border); border-radius: 20px;
+      padding: 40px; margin: 40px 0 80px;
+    }
+    .gear-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 24px;
+    }
+    .gear-item {
+      background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.06);
+      padding: 20px; border-radius: 14px;
+    }
+    .gear-title {
+      font-size: 1.05rem; font-weight: 700; color: #fff; margin-bottom: 8px; display: flex; align-items: center; gap: 8px;
+    }
+    .gear-desc {
+      font-size: 0.85rem; color: #999; line-height: 1.6;
+    }
+
+    /* Lightbox Modal */
+    .lightbox {
+      position: fixed; inset: 0; z-index: 2000;
+      background: rgba(0, 0, 0, 0.96);
+      display: none; align-items: center; justify-content: center;
+      flex-direction: column;
+    }
+    .lightbox.active { display: flex; }
+    .lb-close {
+      position: absolute; top: 20px; right: 28px;
+      background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2);
+      color: #fff; width: 44px; height: 44px; border-radius: 50%;
+      font-size: 1.4rem; cursor: pointer; display: flex; align-items: center; justify-content: center;
+      transition: all 0.2s; z-index: 2010;
+    }
+    .lb-close:hover { background: var(--red-accent); border-color: var(--red-accent); }
+    .lb-content {
+      position: relative; max-width: 90vw; max-height: 82vh; display: flex; align-items: center; justify-content: center;
+    }
+    .lb-img {
+      max-width: 90vw; max-height: 80vh; object-fit: contain; border-radius: 8px;
+      box-shadow: 0 0 40px rgba(0, 0, 0, 0.8);
+    }
+    .lb-nav {
+      position: absolute; top: 50%; transform: translateY(-50%);
+      background: rgba(0,0,0,0.6); border: 1px solid rgba(255,255,255,0.2);
+      color: #fff; width: 50px; height: 50px; border-radius: 50%;
+      font-size: 1.4rem; cursor: pointer; display: flex; align-items: center; justify-content: center;
+      transition: all 0.2s; z-index: 2010;
+    }
+    .lb-nav:hover { background: var(--gold); color: #000; }
+    .lb-prev { left: -65px; }
+    .lb-next { right: -65px; }
+    .lb-caption {
+      margin-top: 16px; color: #ccc; font-size: 0.95rem; text-align: center; max-width: 800px;
+    }
+
+    /* Footer / Booking */
+    .booking-card {
+      background: radial-gradient(circle at center, rgba(212, 175, 55, 0.15) 0%, rgba(18, 18, 24, 0.9) 75%);
+      border: 1px solid var(--gold); border-radius: 20px;
+      padding: 50px 30px; text-align: center; margin-bottom: 60px;
+    }
+    .booking-title {
+      font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 800; color: #fff; margin-bottom: 12px;
+    }
+    .booking-sub {
+      color: #aaa; max-width: 650px; margin: 0 auto 28px; font-size: 0.95rem;
+    }
+    .contact-chips {
+      display: flex; justify-content: center; gap: 14px; flex-wrap: wrap;
+    }
+    .c-chip {
+      background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #fff; padding: 10px 20px; border-radius: 30px; text-decoration: none;
+      font-size: 0.88rem; font-weight: 600; display: inline-flex; align-items: center; gap: 8px;
+      transition: all 0.25s;
+    }
+    .c-chip:hover {
+      background: var(--gold); color: #000; border-color: var(--gold);
+      box-shadow: 0 0 16px var(--gold-glow);
+    }
+
+    footer {
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 30px 24px; text-align: center; color: #666; font-size: 0.82rem;
+    }
+
+    @media (max-width: 768px) {
+      .top-nav { padding: 12px 16px; }
+      .nav-links { display: none; }
+      .lb-prev { left: 10px; }
+      .lb-next { right: 10px; }
+      .gear-section { padding: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ── NAVIGATION BAR ── -->
+  <nav class="top-nav">
+    <a href="portfolio.html" class="brand">
+      <span>🏁</span> PERCUSSIONMAN <span>/ Motorsport</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="motorsport.html" class="nav-link active">🏎️ Motorsport</a></li>
+      <li><a href="concert.html" class="nav-link">🎸 Concert</a></li>
+      <li><a href="commercial.html" class="nav-link">📦 Commercial</a></li>
+      <li><a href="portrait.html" class="nav-link">📸 Portrait</a></li>
+      <li><a href="resume.html" class="nav-link">📄 CV / Resume</a></li>
+    </ul>
+    <div class="nav-tools">
+      <div class="lang-switcher">
+        <button class="lang-btn active" data-lang="th" onclick="setLang('th')">TH</button>
+        <button class="lang-btn" data-lang="en" onclick="setLang('en')">EN</button>
+      </div>
+      <a href="portfolio.html" class="btn-main-port">
+        <span class="lang-th">← พอร์ตหลัก</span>
+        <span class="lang-en">← All Works</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- ── HERO HEADER ── -->
+  <header class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span>⚡ TRACKSIDE MEDIA SPECIALIST</span>
+      </div>
+      <h1>
+        <span class="lang-th">บันทึกพลังความเร็ว & ฟิสิกส์มอเตอร์สปอร์ต</span>
+        <span class="lang-en">Capturing Velocity & Motorsport Dynamics</span>
+      </h1>
+      <p class="hero-sub">
+        <span class="lang-th">
+          ช่างภาพและผู้ผลิตสื่อสายมอเตอร์สปอร์ตมืออาชีพ บันทึกภาพจังหวะการตัดไลน์เอเปก (Apex), ช็อต Panning ความเร็วสูง, ควันยางดริฟต์ และการเล่าเรื่องในพิทเลน สำหรับทีมแข่ง สปอนเซอร์ และรายการชิงแชมป์ระดับประเทศ
+        </span>
+        <span class="lang-en">
+          Professional trackside motorsport photographer & visual specialist. Precision apex framing, high-speed panning physics, tire smoke transitions, and pit lane storytelling across national championships.
+        </span>
+      </p>
+
+      <div class="hero-stats">
+        <div class="stat-box">
+          <div class="stat-num">5+</div>
+          <div class="stat-label lang-th">ปีประสบการณ์</div>
+          <div class="stat-label lang-en">Years Exp</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">6</div>
+          <div class="stat-label lang-th">ซีรีส์สนามแข่งหลัก (TH & MY)</div>
+          <div class="stat-label lang-en">Major Series (TH & MY)</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">8K/RAW</div>
+          <div class="stat-label lang-th">กล้องเรือธง Nikon Z8</div>
+          <div class="stat-label lang-en">Nikon Z8 Flagship</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">24h</div>
+          <div class="stat-label lang-th">ส่งรูปด่วนวันแข่ง</div>
+          <div class="stat-label lang-en">Fast Delivery</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ── MAIN CONTENT ── -->
+  <main class="container">
+
+    <div class="section-title-wrap">
+      <div>
+        <span class="sec-tag">Featured Series</span>
+        <h2 class="sec-title">
+          <span class="lang-th">อัลบั้มภาพการแข่งขันที่คัดสรร (Curated Race Sets)</span>
+          <span class="lang-en">Curated Championship Albums</span>
+        </h2>
+      </div>
+    </div>
+
+    <div class="album-grid">
+
+      <!-- Album 0 (Featured International): Sepang 1000km (S1K 2026) Malaysia -->
+      <div class="album-card" onclick="openGallery('s1k', 0)">
+        <div class="album-thumb-wrap">
+          <img src="img/s1k_01.jpg" alt="Sepang 1000km (S1K 2026) — Sepang International Circuit, Malaysia" loading="lazy">
+          <span class="album-badge">🇲🇾 Sepang 1000km (S1K)</span>
+          <span class="album-count">
+            <span class="lang-th">28 รูป (Full Res)</span>
+            <span class="lang-en">28 Photos (Full Res)</span>
+          </span>
+        </div>
+        <div class="album-info">
+          <h3 class="album-name">Sepang 1000km (S1K 2026) — International Endurance Race</h3>
+          <div class="album-meta">📍 Sepang International Circuit, Malaysia | SCHMACO / Piston Project / R&amp;R</div>
+          <p class="album-desc lang-th">
+            ปฏิบัติภารกิจช่างภาพมอเตอร์สปอร์ตระดับนานาชาติ ณ สนามเซปัง ประเทศมาเลเซีย บันทึกการแข่ง Endurance 1,000 กม. ครบทุกช่วงเวลา ตั้งแต่ Starting Grid แสงแดดจ้า ช็อต Panning หน้าธงมาเลเซียยักษ์ แสงทองยามเย็น จนถึงการดวลความเร็วและพิทสต็อปกลางคืนสุดดราม่า
+          </p>
+          <p class="album-desc lang-en">
+            International endurance race coverage at Sepang International Circuit, Malaysia. Full day-to-night storytelling from starting grid and giant Malaysian flag panning to golden-hour chases, blazing headlights, and dramatic night endurance pit stops.
+          </p>
+          <div class="album-action">
+            <span class="lang-th">🖼️ คลิกเปิดดูอัลบั้มเต็มจอ (28 รูป)</span>
+            <span class="lang-en">🖼️ View Full Screen Album (28 Photos)</span>
+            <span>→</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Album 1: Thailand Super Series 2026 -->
+      <div class="album-card" onclick="openGallery('tss', 0)">
+        <div class="album-thumb-wrap">
+          <img src="img/tss_01.jpg" alt="Thailand Super Series 2026 — Chang International Circuit" loading="lazy">
+          <span class="album-badge">🏎️ Thailand Super Series</span>
+          <span class="album-count">
+            <span class="lang-th">8 รูป (Full Res)</span>
+            <span class="lang-en">8 Photos (Full Res)</span>
+          </span>
+        </div>
+        <div class="album-info">
+          <h3 class="album-name">Thailand Super Series 2026 — Chang International Circuit</h3>
+          <div class="album-meta">📍 Chang International Circuit, Buriram | TSS 2026</div>
+          <p class="album-desc lang-th">
+            การแข่งขันรถยนต์ทางเรียบระดับแถวหน้าของไทย บันทึกการดวลความเร็ว Panning Shot แบบ High-Speed หน้าแกรนด์สแตนด์สนามช้างฯ จังหวะปะทะลายเบียดคู่ขนาน และลวดลายตัวแข่ง Super Compact ท่ามกลางอุณหภูมิแทร็กเดือด
+          </p>
+          <p class="album-desc lang-en">
+            Thailand's premier GT & touring car championship. Precision high-speed panning photography capturing wheel-to-wheel battles, aero dynamics, and vibrant team liveries under intense circuit heat.
+          </p>
+          <div class="album-action">
+            <span class="lang-th">🖼️ คลิกเปิดดูอัลบั้มเต็มจอ (8 รูป)</span>
+            <span class="lang-en">🖼️ View Full Screen Album (8 Photos)</span>
+            <span>→</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Album 2: Bangsaen Grand Prix 2026 -->
+      <div class="album-card" onclick="openGallery('bangsaen', 0)">
+        <div class="album-thumb-wrap">
+          <img src="img/bs_01.jpg" alt="Bangsaen Grand Prix 2026 — Street Circuit" loading="lazy">
+          <span class="album-badge">🌴 Bangsaen Grand Prix</span>
+          <span class="album-count">
+            <span class="lang-th">8 รูป (Full Res)</span>
+            <span class="lang-en">8 Photos (Full Res)</span>
+          </span>
+        </div>
+        <div class="album-info">
+          <h3 class="album-name">Bangsaen Grand Prix 2026 — Street Circuit (Piston Project)</h3>
+          <div class="album-meta">📍 Bangsaen Street Circuit, Chonburi | Piston Project / BKC #65</div>
+          <p class="album-desc lang-th">
+            เทศกาลมอเตอร์สปอร์ตระดับตำนานเลียบชายหาดบางแสน บันทึกจังหวะการตัดไลน์เอเปกชิดกำแพงคอนกรีต บรรยากาศพิทชั่วคราวริมถนนทิวมะพร้าว การเตรียมความพร้อมของนักแข่ง และอารมณ์ความมุ่งมั่นของทีม Piston Project / BKC Motorsport
+          </p>
+          <p class="album-desc lang-en">
+            The iconic street race along Bangsaen Beach. Precision framing capturing concrete barrier apex clips, temporary beachside pit lane atmosphere under palm trees, driver cockpit preparation, and high-stakes teamwork with Piston Project / BKC Motorsport.
+          </p>
+          <div class="album-action">
+            <span class="lang-th">🖼️ คลิกเปิดดูอัลบั้มเต็มจอ (8 รูป)</span>
+            <span class="lang-en">🖼️ View Full Screen Album (8 Photos)</span>
+            <span>→</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Album 3: D1GP Thailand Pro Drift -->
+      <div class="album-card" onclick="openGallery('d1gp', 0)">
+        <div class="album-thumb-wrap">
+          <img src="img/d1gp_06.jpg" alt="D1 Grand Prix Thailand — Pro Drift Series" loading="lazy">
+          <span class="album-badge">🏁 D1GP Pro Drift</span>
+          <span class="album-count">
+            <span class="lang-th">6 รูป (Full Res)</span>
+            <span class="lang-en">6 Photos (Full Res)</span>
+          </span>
+        </div>
+        <div class="album-info">
+          <h3 class="album-name">D1 Grand Prix Thailand — Pro Drift Series</h3>
+          <div class="album-meta">📍 Impact Speed Park | Motul P'Pubz #87</div>
+          <p class="album-desc lang-th">
+            การถ่ายภาพความเร็วสูงในรูปแบบ Panning Shot ดักจับจังหวะการดริฟต์เข้าโค้ง มุมแคมเบอร์ล้อ ควันยางท่วมแทร็ก และช็อตมาสเตอร์พีซไนท์ดริฟต์รอบกลางคืน
+          </p>
+          <p class="album-desc lang-en">
+            High-speed panning action capturing high-angle drift transitions, wheel camber dynamics, tire smoke density, and dramatic night battle showcase.
+          </p>
+          <div class="album-action">
+            <span class="lang-th">🖼️ คลิกเปิดดูอัลบั้มเต็มจอ (6 รูป)</span>
+            <span class="lang-en">🖼️ View Full Screen Album (6 Photos)</span>
+            <span>→</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Album 4: Phuket Circuit Series -->
+      <div class="album-card" onclick="openGallery('phuket', 0)">
+        <div class="album-thumb-wrap">
+          <img src="img/phuket_01.jpg" alt="Phuket Circuit Speed & Apex Dynamics" loading="lazy">
+          <span class="album-badge">🏎️ Circuit Racing</span>
+          <span class="album-count">
+            <span class="lang-th">7 รูป (Full Res)</span>
+            <span class="lang-en">7 Photos (Full Res)</span>
+          </span>
+        </div>
+        <div class="album-info">
+          <h3 class="album-name">Phuket Circuit Speed & Apex Dynamics</h3>
+          <div class="album-meta">📍 สนามแข่งรถภูเก็ต (Phuket Racing Circuit)</div>
+          <p class="album-desc lang-th">
+            จับจังหวะการตัดไลน์ Apex ในโค้งความเร็วสูง สะท้อนฟิสิกส์การถ่ายโอนน้ำหนักของตัวถังและช่วงล่างรถแข่ง พร้อมมู้ดบรรยากาศพิทเลนและแพดด็อก
+          </p>
+          <p class="album-desc lang-en">
+            Precision apex framing through high-speed turns, capturing chassis weight transfer, suspension compression, and paddock/pit lane team atmosphere.
+          </p>
+          <div class="album-action">
+            <span class="lang-th">🖼️ คลิกเปิดดูอัลบั้มเต็มจอ (7 รูป)</span>
+            <span class="lang-en">🖼️ View Full Screen Album (7 Photos)</span>
+            <span>→</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Album 5: Rotax Max Challenge (RMC) Karting -->
+      <div class="album-card" onclick="openGallery('rmc', 0)">
+        <div class="album-thumb-wrap">
+          <img src="img/rmc_06.jpg" alt="Rotax Max Challenge Thailand — Junior Karting" loading="lazy">
+          <span class="album-badge">🏆 RMC Karting</span>
+          <span class="album-count">
+            <span class="lang-th">6 รูป (Full Res)</span>
+            <span class="lang-en">6 Photos (Full Res)</span>
+          </span>
+        </div>
+        <div class="album-info">
+          <h3 class="album-name">Rotax Max Challenge Thailand — Junior Karting</h3>
+          <div class="album-meta">📍 RMC 2026 Round 3 | น้องเฮเดย์ #289 (Tony Kart)</div>
+          <p class="album-desc lang-th">
+            ซีรีส์การแข่งขันโกคาร์ทเยาวชนชิงแชมป์ประเทศไทย บันทึกภาพอารมณ์ความมุ่งมั่น บรรยากาศการเซ็ตติ้งรถในพิทเลน ช็อตดวลความเร็วเข้าโค้ง และการฉลองถ้วยรางวัลโพเดียม
+          </p>
+          <p class="album-desc lang-en">
+            Thailand National Junior Karting Championship series — documenting intense driver focus, technical pit lane tuning, wheel-to-wheel battles, and podium celebrations.
+          </p>
+          <div class="album-action">
+            <span class="lang-th">🖼️ คลิกเปิดดูอัลบั้มเต็มจอ (6 รูป)</span>
+            <span class="lang-en">🖼️ View Full Screen Album (6 Photos)</span>
+            <span>→</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Album 6: Supercars Chang & Sepang -->
+      <div class="album-card" onclick="openGallery('circuit', 0)">
+        <div class="album-thumb-wrap">
+          <img src="img/MA900052_fullres.jpg" alt="Chang & Sepang International Supercars" loading="lazy">
+          <span class="album-badge">🏁 FIA GT / Supercar</span>
+          <span class="album-count">
+            <span class="lang-th">47 รูป (Full Res)</span>
+            <span class="lang-en">47 Photos (Full Res)</span>
+          </span>
+        </div>
+        <div class="album-info">
+          <h3 class="album-name">Chang & Sepang International Supercars</h3>
+          <div class="album-meta">📍 Buriram (TH) & Sepang International Circuit (MY)</div>
+          <p class="album-desc lang-th">
+            รวมภาพถ่ายความเร็วระดับสากล ซูเปอร์คาร์ รถแข่ง GT3, TCR, และทัวริ่งคาร์ ณ สองสนามแข่งมาตรฐานโลก FIA Grade 1
+          </p>
+          <p class="album-desc lang-en">
+            Comprehensive high-speed supercar archive spanning GT3, TCR, and international touring cars across two FIA Grade 1 international circuits.
+          </p>
+          <div class="album-action">
+            <span class="lang-th">🖼️ คลิกเปิดดูอัลบั้มเต็มจอ (47 รูป)</span>
+            <span class="lang-en">🖼️ View Full Screen Album (47 Photos)</span>
+            <span>→</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ── GEAR & TECHNICAL CAPABILITIES ── -->
+    <div class="gear-section">
+      <span class="sec-tag">Technical Standards</span>
+      <h3 style="font-size: 1.6rem; font-weight: 800; color: #fff; margin-top: 4px;">
+        <span class="lang-th">มาตรฐานอุปกรณ์ & เวิร์กโฟลว์มอเตอร์สปอร์ต</span>
+        <span class="lang-en">Motorsport Equipment & Trackside Workflow</span>
+      </h3>
+
+      <div class="gear-grid">
+        <div class="gear-item">
+          <div class="gear-title">📷 Nikon Z8 Flagship</div>
+          <div class="gear-desc lang-th">เซนเซอร์ Full-Frame 45.7MP ชัตเตอร์อิเล็กทรอนิกส์ความเร็วสูง ไร้การบิดเบี้ยวของภาพ (Zero Rolling Shutter) จับภาพสปีด 200+ กม./ชม. ได้คมกริบ</div>
+          <div class="gear-desc lang-en">45.7MP Full-Frame sensor with high-speed electronic shutter and zero rolling shutter distortion, tracking 200+ km/h vehicles with razor sharpness.</div>
+        </div>
+        <div class="gear-item">
+          <div class="gear-title">🏎️ High-Speed Panning</div>
+          <div class="gear-desc lang-th">เชี่ยวชาญเทคนิคชัตเตอร์ต่ำ (1/30s - 1/80s) ลากเส้นสปีดแบล็คกราวด์ให้มีมิติความเร็วสูงสุด ขณะที่ตัวรถและสติ๊กเกอร์สปอนเซอร์ยังคงคมชัด 100%</div>
+          <div class="gear-desc lang-en">Mastery of low-shutter panning (1/30s - 1/80s) creating dynamic motion blur backgrounds while keeping car details and sponsor logos 100% tack sharp.</div>
+        </div>
+        <div class="gear-item">
+          <div class="gear-title">🎨 ACES & RAW Color Grading</div>
+          <div class="gear-desc lang-th">เกรดสีใน DaVinci Resolve สตรีมไลน์สีรถแข่ง สียาง และแสงสนามให้มีมู้ดแอนด์โทนดุดัน ทันสมัย พร้อมส่งภาพไฮไลท์ด่วนภายในวันแข่ง (Same-Day Delivery)</div>
+          <div class="gear-desc lang-en">Color grading pipeline in DaVinci Resolve ensuring accurate sponsor colors and aggressive cinematic tones, with same-day fast social media delivery.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── BOOKING & CONTACT ── -->
+    <div class="booking-card">
+      <h3 class="booking-title">
+        <span class="lang-th">พร้อมร่วมงานกับทีมแข่ง, สปอนเซอร์ และมีเดีย</span>
+        <span class="lang-en">Available for Racing Teams, Sponsors & Media</span>
+      </h3>
+      <p class="booking-sub">
+        <span class="lang-th">รับงานช่างภาพประจำทีมแข่ง (Official Team Media), บันทึกภาพโปรโมตสปอนเซอร์, งานแข่งขันชิงแชมป์ทั่วประเทศ และบริการส่งรูปด่วนวันงาน</span>
+        <span class="lang-en">Open for Official Team Media bookings, sponsor marketing coverage, championship round assignments, and same-day social media delivery.</span>
+      </p>
+
+      <div class="contact-chips">
+        <a href="tel:0899977941" class="c-chip">📞 089-997-7941</a>
+        <a href="https://line.me/ti/p/~kajornsak" target="_blank" class="c-chip">💬 LINE: kajornsak</a>
+        <a href="mailto:percussionman01@gmail.com" class="c-chip">✉️ percussionman01@gmail.com</a>
+        <a href="resume.html" class="c-chip" style="background:var(--gold);color:#000;">📄 ดูเรซูเม่ (Resume)</a>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ── LIGHTBOX MODAL ── -->
+  <div class="lightbox" id="lightbox">
+    <button class="lb-close" onclick="closeLightbox()">✕</button>
+    <div class="lb-content">
+      <button class="lb-nav lb-prev" onclick="prevImage()">❮</button>
+      <img src="" alt="" class="lb-img" id="lbImg">
+      <button class="lb-nav lb-next" onclick="nextImage()">❯</button>
+    </div>
+    <div class="lb-caption" id="lbCaption"></div>
+  </div>
+
+  <footer>
+    <span>© 2026 <strong>Kajornsak Jaikong (Percussionman)</strong> — All Rights Reserved.</span>
+  </footer>
+
+  <script>
+    // Bilingual Switcher
+    function setLang(lang) {
+      const isEn = lang === 'en';
+      document.body.classList.toggle('lang-en', isEn);
+      document.documentElement.lang = isEn ? 'en' : 'th';
+      document.querySelectorAll('.lang-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.lang === lang);
+      });
+      try { localStorage.setItem('perman_lang', lang); } catch(e){}
+    }
+    (function() {
+      try {
+        const saved = localStorage.getItem('perman_lang');
+        if (saved === 'en') setLang('en');
+      } catch(e){}
+    })();
+
+    // Gallery Collections
+    const galleries = {
+      s1k: {
+        title: 'Sepang 1000km (S1K 2026) — Sepang International Circuit, Malaysia',
+        images: [
+          'img/s1k_01.jpg', 'img/s1k_02.jpg', 'img/s1k_03.jpg', 'img/s1k_04.jpg',
+          'img/s1k_05.jpg', 'img/s1k_06.jpg', 'img/s1k_07.jpg', 'img/s1k_08.jpg',
+          'img/s1k_09.jpg', 'img/s1k_10.jpg', 'img/s1k_11.jpg', 'img/s1k_12.jpg',
+          'img/s1k_13.jpg', 'img/s1k_14.jpg', 'img/s1k_15.jpg', 'img/s1k_16.jpg',
+          'img/s1k_17.jpg', 'img/s1k_18.jpg', 'img/s1k_19.jpg', 'img/s1k_20.jpg',
+          'img/s1k_21.jpg', 'img/s1k_22.jpg', 'img/s1k_23.jpg', 'img/s1k_24.jpg',
+          'img/s1k_25.jpg', 'img/s1k_26.jpg', 'img/s1k_27.jpg', 'img/s1k_28.jpg'
+        ]
+      },
+      tss: {
+        title: 'Thailand Super Series 2026 — Chang International Circuit',
+        images: [
+          'img/tss_01.jpg', 'img/tss_02.jpg', 'img/tss_03.jpg', 'img/tss_04.jpg',
+          'img/tss_05.jpg', 'img/tss_06.jpg', 'img/tss_07.jpg', 'img/tss_08.jpg'
+        ]
+      },
+      bangsaen: {
+        title: 'Bangsaen Grand Prix 2026 — Street Circuit (Piston Project)',
+        images: [
+          'img/bs_01.jpg', 'img/bs_02.jpg', 'img/bs_03.jpg', 'img/bs_04.jpg',
+          'img/bs_05.jpg', 'img/bs_06.jpg', 'img/bs_07.jpg', 'img/bs_08.jpg'
+        ]
+      },
+      d1gp: {
+        title: 'D1 Grand Prix Thailand — Pro Drift Series',
+        images: [
+          'img/d1gp_01.jpg', 'img/d1gp_02.jpg', 'img/d1gp_03.jpg',
+          'img/d1gp_04.jpg', 'img/d1gp_05.jpg', 'img/d1gp_06.jpg'
+        ]
+      },
+      phuket: {
+        title: 'Phuket Circuit Speed & Apex Dynamics',
+        images: [
+          'img/phuket_01.jpg', 'img/phuket_02.jpg', 'img/phuket_03.jpg',
+          'img/phuket_04.jpg', 'img/phuket_05.jpg', 'img/phuket_06.jpg', 'img/phuket_07.jpg'
+        ]
+      },
+      rmc: {
+        title: 'Rotax Max Challenge Thailand — Junior Karting',
+        images: [
+          'img/rmc_01.jpg', 'img/rmc_02.jpg', 'img/rmc_03.jpg',
+          'img/rmc_04.jpg', 'img/rmc_05.jpg', 'img/rmc_06.jpg'
+        ]
+      },
+      circuit: {
+        title: 'Chang & Sepang International Supercars',
+        images: [
+          'img/MA900004.jpg', 'img/MA900010.jpg', 'img/MA900014_2048px.jpg', 'img/MA900034.jpg',
+          'img/MA900052_fullres.jpg', 'img/MA900053_fullres.jpg', 'img/MA900061_fullres.jpg', 'img/MA900069.jpg',
+          'img/MA900085_fullres.jpg', 'img/MA900086.jpg', 'img/MA900092_fullres.jpg', 'img/MA900110.jpg',
+          'img/MA900122.jpg', 'img/MA900152_fullres.jpg', 'img/MA900218_fullres.jpg', 'img/MA900258_fullres.jpg',
+          'img/MA900259_fullres.jpg', 'img/MA900286_fullres.jpg', 'img/MA900313_fullres.jpg', 'img/MA900377_fullres.jpg',
+          'img/MA900495_fullres.jpg', 'img/MA900558_fullres.jpg', 'img/MA900566_fullres.jpg', 'img/MA900584_fullres.jpg',
+          'img/MA900624_fullres.jpg', 'img/MA900746_fullres.jpg', 'img/MA900886_fullres.jpg', 'img/MA901054_fullres.jpg',
+          'img/MA901089_fullres.jpg', 'img/MA901246_fullres.jpg', 'img/MA901331_fullres.jpg', 'img/MA901363_fullres.jpg',
+          'img/MA901492_fullres.jpg', 'img/MA901499_fullres.jpg', 'img/MA901511_fullres.jpg', 'img/MA901563_fullres.jpg',
+          'img/MA901779_fullres.jpg', 'img/MA901883_fullres.jpg', 'img/MAN00009.jpg', 'img/MAN00010_fullres.jpg',
+          'img/MAN00142_fullres.jpg', 'img/MAN00260_fullres.jpg', 'img/MAN00319_fullres.jpg', 'img/MAN00451_fullres.jpg',
+          'img/MAN00461_fullres.jpg', 'img/MAN00502_fullres.jpg', 'img/MAN00630_fullres.jpg'
+        ]
+      }
+    };
+
+    let curGal = 'tss';
+    let curIdx = 0;
+
+    function openGallery(galKey, idx) {
+      curGal = galKey;
+      curIdx = idx || 0;
+      updateLightbox();
+      document.getElementById('lightbox').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    function updateLightbox() {
+      const gal = galleries[curGal];
+      if (!gal || !gal.images.length) return;
+      document.getElementById('lbImg').src = gal.images[curIdx];
+      document.getElementById('lbCaption').textContent = `${gal.title} (${curIdx + 1} / ${gal.images.length})`;
+    }
+
+    function prevImage() {
+      const gal = galleries[curGal];
+      curIdx = (curIdx - 1 + gal.images.length) % gal.images.length;
+      updateLightbox();
+    }
+
+    function nextImage() {
+      const gal = galleries[curGal];
+      curIdx = (curIdx + 1) % gal.images.length;
+      updateLightbox();
+    }
+
+    // Keyboard navigation
+    window.addEventListener('keydown', e => {
+      if (!document.getElementById('lightbox').classList.contains('active')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') prevImage();
+      if (e.key === 'ArrowRight') nextImage();
+    });
+  </script>
+</body>
+</html>
