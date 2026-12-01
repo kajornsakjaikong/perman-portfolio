@@ -1375,11 +1375,43 @@
       </p>
     </div>
     <span style="font-size:.82rem;color:var(--yellow);background:rgba(255,215,0,.08);border:1px solid rgba(255,215,0,.25);padding:5px 14px;border-radius:20px;font-weight:600;">
-      📁 6 Curated Albums
+      📁 7 Curated Albums
     </span>
   </div>
 
   <div class="ms-albums-grid">
+    <!-- Album Latest: Super Endurance 12 Hours 2026 -->
+    <div class="ms-album-card" onclick="openGallery('super_endurance',0)">
+      <div class="ms-album-thumb">
+        <img src="img/se_01.jpg" alt="Super Endurance 12 Hours 2026 — Chang International Circuit, Buriram" loading="lazy">
+        <span class="ms-album-badge">🌙 Super Endurance 12H</span>
+        <span class="ms-album-count">
+          <span class="lang-th">📁 อัลบั้ม 24 รูป (Full Res)</span>
+          <span class="lang-en">📁 Album · 24 Photos (Full Res)</span>
+        </span>
+      </div>
+      <div class="ms-album-info">
+        <h4 class="ms-album-h3">Super Endurance 12 Hours 2026 — Chang International Circuit</h4>
+        <div class="ms-album-meta">
+          <span class="lang-th">📍 Chang International Circuit, Buriram | Car #446 &amp; #521 (12H Endurance)</span>
+          <span class="lang-en">📍 Chang International Circuit, Buriram | Car #446 &amp; #521 (12H Endurance)</span>
+        </div>
+        <p class="ms-album-desc lang-th">
+          ศึกมาราธอน 12 ชั่วโมงสุดเดือดรายการล่าสุด ณ สนามช้าง อินเตอร์เนชั่นแนล เซอร์กิต ถ่ายทอดเรื่องราวตลอดวันยันเที่ยงคืนของรถแข่ง #446 และ #521 ตั้งแต่ช็อต Panning คมกริบหน้าป้าย Chang &amp; HONDA แสงกลางคืนหน้าอัฒจันทร์ BURIRAM พิทสต็อปเติมน้ำมัน ค็อกพิทนักขับ จนถึงวินาทีตัดเส้นชัยและฉลองหลังจบ 12 ชม.
+        </p>
+        <p class="ms-album-desc lang-en">
+          Latest 12-hour endurance marathon coverage at Chang International Circuit, Buriram for Car #446 &amp; #521. Full day-to-midnight storytelling featuring illuminated BURIRAM grandstand night panning, checkered finish line, refueling pit stops, cockpit focus, and post-race celebrations.
+        </p>
+        <div class="ms-album-action">
+          <span>
+            <span class="lang-th">🖼️ เปิดดูอัลบั้มเต็มจอ (24 Photos)</span>
+            <span class="lang-en">🖼️ View Full Album (24 Photos)</span>
+          </span>
+          <span>→</span>
+        </div>
+      </div>
+    </div>
+
     <!-- Album 0 (Featured International): Sepang 1000km (S1K 2026) Malaysia -->
     <div class="ms-album-card" onclick="openGallery('s1k',0)">
       <div class="ms-album-thumb">
@@ -1937,6 +1969,17 @@ const galleries = {
       'img/rmc_06.jpg',
     ]
   },
+  super_endurance: {
+    title: 'Super Endurance 12 Hours 2026 — Chang International Circuit (Car #446 & #521 · 24 Photos)',
+    images: [
+      'img/se_01.jpg', 'img/se_02.jpg', 'img/se_03.jpg', 'img/se_04.jpg',
+      'img/se_05.jpg', 'img/se_06.jpg', 'img/se_07.jpg', 'img/se_08.jpg',
+      'img/se_09.jpg', 'img/se_10.jpg', 'img/se_11.jpg', 'img/se_12.jpg',
+      'img/se_13.jpg', 'img/se_14.jpg', 'img/se_15.jpg', 'img/se_16.jpg',
+      'img/se_17.jpg', 'img/se_18.jpg', 'img/se_19.jpg', 'img/se_20.jpg',
+      'img/se_21.jpg', 'img/se_22.jpg', 'img/se_23.jpg', 'img/se_24.jpg'
+    ]
+  },
   s1k: {
     title: 'Sepang 1000km (S1K 2026) — Sepang International Circuit, Malaysia (28 Photos)',
     images: [
@@ -2034,6 +2077,7 @@ let plbIdx = 0;
 
 function openPLB(i){ openGallery('product', i||0); }
 function openSCGLB(i){ openGallery('scg', i||0); }
+function openSuperEnduranceLB(i){ openGallery('super_endurance', i||0); }
 function openS1kLB(i){ openGallery('s1k', i||0); }
 function openTssLB(i){ openGallery('tss', i||0); }
 function openBangsaenLB(i){ openGallery('bangsaen', i||0); }
