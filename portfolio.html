@@ -1375,11 +1375,43 @@
       </p>
     </div>
     <span style="font-size:.82rem;color:var(--yellow);background:rgba(255,215,0,.08);border:1px solid rgba(255,215,0,.25);padding:5px 14px;border-radius:20px;font-weight:600;">
-      📁 7 Curated Albums
+      📁 8 Curated Albums
     </span>
   </div>
 
   <div class="ms-albums-grid">
+    <!-- Album Featured Editorial: Porsche 911 GT3 RS — Bangkok Night Run & Das Treffen 11 -->
+    <div class="ms-album-card" onclick="openGallery('gt3rs',0)">
+      <div class="ms-album-thumb">
+        <img src="img/gt3rs_01.jpg" alt="Porsche 911 GT3 RS — Bangkok Night Run & Das Treffen 11" loading="lazy">
+        <span class="ms-album-badge">🔴 Porsche 911 GT3 RS</span>
+        <span class="ms-album-count">
+          <span class="lang-th">📁 อัลบั้ม 30 รูป (Full Res)</span>
+          <span class="lang-en">📁 Album · 30 Photos (Full Res)</span>
+        </span>
+      </div>
+      <div class="ms-album-info">
+        <h4 class="ms-album-h3">Porsche 911 GT3 RS — Bangkok Night Run &amp; Das Treffen 11</h4>
+        <div class="ms-album-meta">
+          <span class="lang-th">📍 Yaowarat • Giant Swing • Expressways • Das Treffen 11, Bangkok</span>
+          <span class="lang-en">📍 Yaowarat • Giant Swing • Expressways • Das Treffen 11, Bangkok</span>
+        </div>
+        <p class="ms-album-desc lang-th">
+          โปรเจกต์ภาพถ่าย Automotive Editorial ระดับนิตยสารของ Porsche 911 GT3 RS (992) สี Guards Red ตะลุยถ่ายทำยามค่ำคืนทั่วแลนด์มาร์กกรุงเทพฯ ทั้งเยาวราช เสาชิงช้า วัดสุทัศน์, Midnight Highway Rolling Shot สปีดจัด, อุโมงค์ไฟ LED, รายละเอียดค็อกพิทคาร์บอน Recaro และบรรยากาศงาน Das Treffen 11
+        </p>
+        <p class="ms-album-desc lang-en">
+          Magazine-grade automotive editorial featuring the Guards Red Porsche 911 GT3 RS (992) across iconic Bangkok night landmarks (Yaowarat Chinatown, Giant Swing, Wat Suthat), midnight expressway rolling shots, LED light tunnel staging, carbon Recaro interior details, and Das Treffen 11.
+        </p>
+        <div class="ms-album-action">
+          <span>
+            <span class="lang-th">🖼️ เปิดดูอัลบั้มเต็มจอ (30 Photos)</span>
+            <span class="lang-en">🖼️ View Full Album (30 Photos)</span>
+          </span>
+          <span>→</span>
+        </div>
+      </div>
+    </div>
+
     <!-- Album Latest: Super Endurance 12 Hours 2026 -->
     <div class="ms-album-card" onclick="openGallery('super_endurance',0)">
       <div class="ms-album-thumb">
@@ -1969,6 +2001,17 @@ const galleries = {
       'img/rmc_06.jpg',
     ]
   },
+  gt3rs: {
+    title: 'Porsche 911 GT3 RS — Bangkok Night Run & Das Treffen 11 (30 Photos)',
+    images: [
+      'img/gt3rs_01.jpg', 'img/gt3rs_02.jpg', 'img/gt3rs_03.jpg', 'img/gt3rs_04.jpg', 'img/gt3rs_05.jpg',
+      'img/gt3rs_06.jpg', 'img/gt3rs_07.jpg', 'img/gt3rs_08.jpg', 'img/gt3rs_09.jpg', 'img/gt3rs_10.jpg',
+      'img/gt3rs_11.jpg', 'img/gt3rs_12.jpg', 'img/gt3rs_13.jpg', 'img/gt3rs_14.jpg', 'img/gt3rs_15.jpg',
+      'img/gt3rs_16.jpg', 'img/gt3rs_17.jpg', 'img/gt3rs_18.jpg', 'img/gt3rs_19.jpg', 'img/gt3rs_20.jpg',
+      'img/gt3rs_21.jpg', 'img/gt3rs_22.jpg', 'img/gt3rs_23.jpg', 'img/gt3rs_24.jpg', 'img/gt3rs_25.jpg',
+      'img/gt3rs_26.jpg', 'img/gt3rs_27.jpg', 'img/gt3rs_28.jpg', 'img/gt3rs_29.jpg', 'img/gt3rs_30.jpg'
+    ]
+  },
   super_endurance: {
     title: 'Super Endurance 12 Hours 2026 — Chang International Circuit (Car #446 & #521 · 24 Photos)',
     images: [
@@ -2077,6 +2120,7 @@ let plbIdx = 0;
 
 function openPLB(i){ openGallery('product', i||0); }
 function openSCGLB(i){ openGallery('scg', i||0); }
+function openGt3rsLB(i){ openGallery('gt3rs', i||0); }
 function openSuperEnduranceLB(i){ openGallery('super_endurance', i||0); }
 function openS1kLB(i){ openGallery('s1k', i||0); }
 function openTssLB(i){ openGallery('tss', i||0); }
